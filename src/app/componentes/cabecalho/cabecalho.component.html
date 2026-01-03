@@ -1,0 +1,13 @@
+<header class="cabecalho">
+    <img src="/assets/logo.png" class="logo">
+    @if(!telaInicial){
+      <div class="link">
+        <button>
+          <img class="seta" src="assets/arrow-left.png" alt="">
+          <a routerLink="/lista-contatos">Voltar</a>
+        </button>
+      </div>
+    }
+    <img [src]="bannerSrc" class="banner">
+    <h1 class="titulo" [innerHTML]="_tituloSanitizado"></h1>
+</header>

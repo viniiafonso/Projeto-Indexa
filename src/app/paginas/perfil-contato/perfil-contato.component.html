@@ -1,0 +1,40 @@
+<app-container>
+  <app-cabecalho [titulo]="'Detalhes do Contato'" [bannerSrc]="'/assets/perfil-contato.png'"></app-cabecalho>
+  <section class="perfil">
+    <div class="imagem-perfil">
+      <img [src]="contato.avatar" alt="Avatar do contato">
+      <h2><strong>{{ contato.nome }}</strong></h2>
+    </div>
+    <app-separador></app-separador>
+    <ul>
+      <li>
+        <i class='material-icons'>call</i>
+        <strong>Telefone</strong>
+      </li>
+      <li class="tabbed">{{ contato.telefone }}</li>
+      <li>
+        <i class='material-icons'>mail</i>
+        <strong>Email</strong>
+      </li>
+      <li class="tabbed">{{ contato.email }}</li>
+      <li>
+        <i class='material-icons'>event_available</i>
+        <strong>Data de nascimento</strong>
+      </li>
+  <li class="tabbed">{{ formatarData(contato.aniversario) }}</li>
+      <li>
+        <i class='material-icons'>language</i>
+        <strong>Redes sociais</strong>
+      </li>
+      <li class="tabbed">{{ contato.redes }}</li>
+    </ul>
+    <div class="botoes">
+      <button (click)="excluir()" class="botao-excluir">
+        Excluir contato
+      </button>
+      <button (click)="editar()" class="botao-editar">
+        Editar
+      </button>
+    </div>
+  </section>
+</app-container>
